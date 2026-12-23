@@ -1,0 +1,36 @@
+/* 25. fejezet, Gauss-törvény. */
+{
+const T25 = { a: [[-2.6, 0, 1], [2.6, 0, -1]], b: [[-3, 1, 2], [2.4, -1.4, 1], [2.6, 2, -1]], c: [[-2.6, 0, 1], [2.6, 0, 1]] };
+SZIM['2/elektromossagtan/25/elmelet/1'] = {
+  leiras: 'Töltések erővonalai és egy mozgatható zárt felület metszete', arany: .7, alap: false, params: [{ id: 'r', nev: 'A zárt felület sugara', jel: 'r', egys: 'm', min: .6, max: 4.4, step: .1, tiz: 1, def: 1.8, szin: 'zold' }],
+  valaszt: [{ id: 'k', nev: 'Töltések (nC)', def: 'a', opciok: [['a', '+1 és −1'], ['b', '+2, +1 és −1'], ['c', '+1 és +1']] }], valtozott: (api, id) => { if (id === 'k') toltesek(api.p, 1); },
+  hatar: () => ({ x0: -7, x1: 7, y0: -4.9, y1: 4.9, sima: true }), huz: p => [{ x: p.c?.[0] ?? -2.6, y: p.c?.[1] ?? 0, be: (x, y) => p.c = [hat(x, -6, 6), hat(y, -4, 4)] }, ...toltesek(p).map(q => ({ x: q.x, y: q.y, be: (x, y) => { q.x = hat(x, -6.5, 6.5); q.y = hat(y, -4.5, 4.5); } }))],
+  rajz(g, p) { const Q = toltesek(p), [cx, cy] = p.c ??= [-2.6, .3], ki = [], be = []; for (const v of erovonalak(Q, { x0: -7, x1: 7, y0: -4.9, y1: 4.9 }, 12, 1)) { nyilasVonal(g, v.P, 'arany', { hol: .6 }); let e = Math.hypot(v.P[0][0] - cx, v.P[0][1] - cy) < p.r; for (const q of v.P) { const m = Math.hypot(q[0] - cx, q[1] - cy) < p.r; if (m !== e) (m ? be : ki).push(q); e = m; } } g.kor(cx, cy, p.r, 'zold', { v: 3, toltes: 'zold', a: .12 }); g.kor(cx, cy, p.r, 'zold', { v: 3 }); for (const q of ki) g.pont(...q, 'voros', 5); for (const q of be) g.pont(...q, 'kek', 5); for (const q of Q) g.tolt(q.x, q.y, q.q, 12 + 3 * (Math.abs(q.q) - 1)); g.pont(cx, cy, 'zold', 5); g.cimke(cx, cy + p.r, 'zárt felület', { ig: 'center', dy: -13, sz: 'zold', m: 15 }); p.ki = ki.length; p.bel = be.length; },
+  adatok: p => { const b = toltesek(p).filter(q => Math.hypot(q.x - (p.c?.[0] ?? -2.6), q.y - (p.c?.[1] ?? .3)) < p.r).reduce((a, q) => a + q.q, 0); return [['kifelé átlépő vonalak', p.ki ?? 12, 'voros'], ['befelé átlépő vonalak', p.bel ?? 0, 'kek'], ['a különbségük', (p.ki ?? 12) - (p.bel ?? 0)], ['a bezárt töltés', sz(b, 0) + ' nC', 'zold'], ['a fluxus, <i>Ψ</i> = <i>Q</i><sub>bent</sub>/<i>ε</i><sub>0</sub>', sz(b * 113, 0) + ' N·m²/C']]; },
+  uzenet: () => '<p>Húzd a zöld felületet a közepénél fogva, vagy magukat a töltéseket. 1 nC töltésből 12 vonal indul.</p>',
+  keplet: '<i>Ψ</i> = <i>Q</i><sub>bent</sub>/<i>ε</i><sub>0</sub><br>a kilépő és a belépő vonalak különbsége csak a bent lévő töltéstől függ',
+  feladatok: [['Vidd a felületet olyan helyre, ahol nincs benne töltés. Mekkora a fluxusa?', 'Nulla: ami vonal belép, az ki is lép.'], ['Zárd körbe egyszerre a +1 és a −1 nC-os töltést! Mit kapsz?', 'A fluxus nulla, pedig a felület pontjaiban van térerősség.'], ['Változik-e a fluxus, ha a felületet megnagyobbítod, de új töltés nem kerül bele?', 'Nem. A térerősség gyengül, a felület viszont ugyanúgy nő.']]
+};
+const toltesek = (p, uj) => { if (!p.Q || uj) p.Q = T25[p.k].map(([x, y, q]) => ({ x, y, q })); return p.Q; };
+
+const sor = (x, y0, y1, q, n = 21) => Array.from({ length: n }, (_, i) => ({ x, y: y0 + (y1 - y0) * i / (n - 1), q: q / n }));
+const ELEK = {
+  pont: { Q: [{ x: -2.6, y: 0, q: 1 }, { x: 2.6, y: 0, q: -1 }] }, azonos: { Q: [{ x: -2.6, y: 0, q: 1 }, { x: 2.6, y: 0, q: 1 }] },
+  lemez: { Q: [...sor(-2.4, -3, 3, 1.6), ...sor(2.4, -3, 3, -1.6)] }, csucs: { Q: [{ x: -2.4, y: 0, q: 1 }, ...sor(2.4, -3.4, 3.4, -1)] },
+  gyuru: { Q: [{ x: 0, y: 0, q: 1 }, ...Array.from({ length: 40 }, (_, i) => ({ x: 3.6 * Math.cos(i * Math.PI / 20), y: 3.6 * Math.sin(i * Math.PI / 20), q: -1 / 40 }))] },
+  arnyek: { Q: [...sor(-5.4, -4.4, 4.4, 2.4, 31), ...sor(5.4, -4.4, 4.4, -2.4, 31)], R: 1.7 }
+};
+const mezo25 = (e, x, y) => { let [a, b] = mezo(e.Q, x, y, 1); if (e.R) { const r2 = x * x + y * y; if (r2 < e.R * e.R) return [0, 0]; const E = mezo(e.Q, 0, 0, 1)[0], k = E * e.R * e.R / r2 / r2; a += k * (x * x - y * y); b += k * 2 * x * y; } return [a, b]; };
+SZIM['2/elektromossagtan/25/kiserlet/1'] = {
+  leiras: 'Olajra szórt grízszemcsék elektródák között', arany: .72, elo: true, alap: false, idoNelkul: true,
+  valaszt: [{ id: 'k', nev: 'Az elektródák alakja', def: 'pont', opciok: [['pont', 'Két ellentétes pont'], ['azonos', 'Két azonos pont'], ['lemez', 'Két lemez'], ['csucs', 'Pont és lemez'], ['gyuru', 'Gyűrű és pont'], ['arnyek', 'Fémgyűrű két lemez között']] }], params: [{ id: 'U', nev: 'Feszültség', jel: 'U', egys: 'kV', min: 0, max: 20, step: 1, def: 10, szin: 'voros' }], kapcs: [{ id: 'v', nev: 'Számolt erővonalak', def: false }],
+  indul(p) { p.S = Array.from({ length: 900 }, (_, i) => ({ x: -6.8 + 13.6 * ((i * .7549 + Math.random() * .02) % 1), y: -4.7 + 9.4 * ((i * .5698 + Math.random() * .02) % 1), f: Math.random() * Math.PI })); }, valtozott: (api, id) => { if (id === 'k') for (const s of api.p.S) s.f = Math.random() * Math.PI; },
+  lep(p, dt) { const e = ELEK[p.k]; for (const s of p.S) { const [a, b] = mezo25(e, s.x, s.y), E = Math.hypot(a, b) * p.U / 10; if (E < 1e-6) continue; const d = Math.sin(2 * (Math.atan2(b, a) - s.f)); s.f += d * Math.min(.45, 60 * E * E * dt * .6); } },
+  hatar: () => ({ x0: -7, x1: 7, y0: -4.9, y1: 4.9, sima: true }),
+  rajz(g, p) { const e = ELEK[p.k]; g.teg(-7, -4.9, 7, 4.9, 'viz', .2); if (p.v) for (const v of erovonalak(p.k === 'arnyek' ? [] : e.Q, { x0: -7, x1: 7, y0: -4.9, y1: 4.9 }, p.k === 'lemez' ? 21 : p.k === 'csucs' || p.k === 'gyuru' ? 14 : 14, 1)) g.vonal(v.P, 'arany', { v: 1.3 }); const c = g.c; c.strokeStyle = szin('ink'); c.lineWidth = 2; c.beginPath(); for (const s of p.S) { const X = g.X(s.x), Y = g.Y(s.y), a = Math.cos(s.f) * 6, b = -Math.sin(s.f) * 6; c.moveTo(X - a, Y - b); c.lineTo(X + a, Y + b); } c.stroke(); if (p.k === 'gyuru') { g.kor(0, 0, 3.6, 'kek', { v: 7 }); g.tolt(0, 0, 1, 14); } else if (p.k === 'lemez' || p.k === 'arnyek') { const x = p.k === 'lemez' ? 2.4 : 5.4, y = p.k === 'lemez' ? 3 : 4.4; g.vonal([[-x, -y], [-x, y]], 'voros', { v: 8 }); g.vonal([[x, -y], [x, y]], 'kek', { v: 8 }); if (e.R) g.kor(0, 0, e.R, 'ko', { v: 8 }); } else if (p.k === 'csucs') { g.tolt(-2.4, 0, 1, 14); g.vonal([[2.4, -3.4], [2.4, 3.4]], 'kek', { v: 8 }); } else for (const q of e.Q) g.tolt(q.x, q.y, q.q, 15); },
+  adatok: p => [['a szemcsék száma', 900], ['a feszültség', sz(p.U, 0) + ' kV', 'voros']],
+  extra(api) { api.gomb('Új szórás', () => { api.p.S = null; const s = SZIM['2/elektromossagtan/25/kiserlet/1']; s.indul(api.p); api.ujra(); }); },
+  uzenet: p => p.k === 'arnyek' ? '<p>A gyűrű belsejében a szemcsék rendezetlenek maradnak: a zárt fém belsejében nincs elektromos mező (<b>Faraday-kalitka</b>).</p>' : p.U ? '<p>A szemcsék a mezőben dipólussá válnak, és a térerősség irányába fordulnak. Ahol gyenge a mező, ott csak lassan.</p>' : '<p>Feszültség nélkül a szemcsék rendezetlenül állnak.</p>',
+  keplet: 'a szemcse a térerősség irányába áll be<br>zárt fém belsejében <i>E</i> = 0', feladatok: [['Hol homogén a mező a két lemez esetén?', 'A lemezek között, a széleiktől távol. A széleknél a vonalak kihajlanak.'], ['Miért biztonságos villámláskor az autóban ülni?', 'A fémkarosszéria Faraday-kalitkaként viselkedik.'], ['Hogyan állnak a szemcsék közvetlenül a fémfelület mellett?', 'Merőlegesen a felületre: a térerősség ott mindig merőleges a fémre.']]
+};
+}

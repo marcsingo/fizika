@@ -67,9 +67,37 @@ small,.tip{font-size:14.5px;color:var(--halk)}
 .szur input{flex:1 1 200px;min-height:44px;padding:4px 14px;border:1px solid var(--vonal);border-radius:4px;background:var(--bg);font-size:16px}
 .tema{margin-top:30px;border-bottom:2px solid var(--ink);padding-bottom:6px}
 .fejezet{display:grid;grid-template-columns:230px minmax(0,1fr);gap:4px 28px;padding:16px 0;border-bottom:1px solid var(--vonal)}
+.fejezet h3 .jegy{font:15px/1.4 "Source Sans 3","Segoe UI",Arial,sans-serif}
 .fejezet h3 span{display:block;font-size:15px;color:var(--halk);font-weight:400}
 .sor{display:grid;grid-template-columns:104px minmax(0,1fr) 150px;gap:0 14px;padding:5px 0}
 .sor p{margin:0;font-size:15.5px;line-height:1.4;color:var(--halk)}.sor b{font-weight:600}.sor .hol{text-align:right}
 .lab{padding-block:22px 30px;font-size:15px;color:var(--halk)}
 @media(max-width:860px){.szin>div,.tan>div,.meres,.cimlap>div{grid-template-columns:minmax(0,1fr)}.vez{padding-top:16px}.cimlap p{margin-bottom:6px}.fejezet{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:560px){.sor{grid-template-columns:minmax(0,1fr);padding:8px 0}.sor .hol{text-align:left}.kep{font-size:18px}}
+
+
+/* Jegyzetolvasó */
+.jegy{font-size:15px;display:inline-block;margin-top:4px}
+.zar{padding:22px 0 60px}.b>.zar>*{max-width:480px}.zar>label:first-child{font-weight:600}.zar>div{display:flex;gap:8px;margin:6px 0 8px}
+.zar input[type=password]{flex:1;min-height:44px;padding:4px 14px;border:1px solid var(--halk);border-radius:4px;background:var(--bg);font-size:18px}
+.zar .hiba{color:var(--voros);margin:8px 0}.zar .hiba:empty{display:none}
+.osav{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:8px;padding:8px 0;background:var(--bg);border-bottom:1px solid var(--vonal)}
+.osav .hol{flex:1;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--halk)}.osav a{padding:10px 8px}
+.olvaso{display:grid;grid-template-columns:250px minmax(0,1fr);gap:28px;align-items:start}
+.tj{position:sticky;top:62px;max-height:calc(100vh - 62px);overflow-y:auto;padding:18px 0 30px;font-size:15.5px;line-height:1.35}
+.tj a{display:block;padding:5px 10px;color:inherit;text-decoration:none;border-left:3px solid transparent}.tj a:hover{text-decoration:underline}
+.tj .sz1{font-weight:600}.tj .sz3{padding-left:24px}.tj a[aria-current]{border-color:var(--kek);color:var(--kek);background:var(--lap)}
+.gorgo{overflow-x:auto;overflow-y:clip}.lapok{margin-inline:auto;background:#fff;color:#1b1e23}
+.lapja{position:relative;padding-block:14px;box-sizing:content-box}.lapja+.lapja{border-top:1px solid #dfe3e9}
+.fo-lap{position:relative;overflow:clip}.fo-lap>canvas,.jegyz>canvas{display:block;width:100%;height:100%}
+.margo{position:absolute;right:0;top:14px}.margo .jegyz{position:absolute;right:0}.jegyz{overflow:clip}
+.fo-lap>a,.jegyz>a{position:absolute;z-index:2;border-radius:3px}.fo-lap>a:hover,.jegyz>a:hover{background:rgb(31 78 121/.12)}
+.keskeny .margo{position:relative;top:0;display:flex;flex-wrap:wrap;gap:10px 14px;padding:0 6px}.keskeny .margo:not(:empty){margin-top:12px;padding-top:12px;border-top:1px dashed #c9ced6}.keskeny .margo .jegyz{position:relative}
+.b>.olv-lab{padding-block:22px 40px;margin-block:0}
+.textLayer{position:absolute;line-height:1;text-size-adjust:none;-webkit-text-size-adjust:none;transform-origin:0 0;z-index:1;--min-font-size:1;--text-scale-factor:calc(var(--total-scale-factor)*var(--min-font-size));--min-font-size-inv:calc(1/var(--min-font-size))}
+.textLayer :is(span,br){color:transparent;position:absolute;white-space:pre;cursor:text;transform-origin:0 0}
+.textLayer>:not(.markedContent),.textLayer .markedContent span:not(.markedContent){--font-height:0;--scale-x:1;--rotate:0deg;font-size:calc(var(--text-scale-factor)*var(--font-height));transform:rotate(var(--rotate)) scaleX(var(--scale-x)) scale(var(--min-font-size-inv))}
+.textLayer .markedContent{display:contents}.textLayer ::selection{background:rgb(31 78 121/.3);color:transparent}
+@media(min-width:1101px){.tgomb{display:none}}
+@media(max-width:1100px){.olvaso{grid-template-columns:minmax(0,1fr)}.tj{display:none;position:fixed;z-index:4;inset:62px 0 auto 0;max-height:70vh;background:var(--bg);padding:12px max(4vw,16px) 20px;border-bottom:1px solid var(--vonal);box-shadow:0 8px 20px rgb(0 0 0/.18)}.nyitva .tj{display:block}}
+@media(max-width:640px){.olvas main.b{padding-inline:0}.osav{padding-inline:12px}.olv-lab{padding-inline:16px}}

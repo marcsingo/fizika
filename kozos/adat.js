@@ -1,3 +1,4 @@
+const JEGYZETEK = [{"az": "00", "fej": [], "cim": "Bevezetés, a fizika története, jelölések"}, {"az": "02", "fej": [2], "cim": "Egyenes vonalú mozgások"}, {"az": "03-04", "fej": [3, 4], "cim": "Síkbeli és térbeli mozgás, körmozgás"}, {"az": "05", "fej": [5], "cim": "Newton törvényei"}, {"az": "05-14", "fej": [5, 14], "cim": "A körmozgás dinamikája, tehetetlenségi erők"}, {"az": "06-07", "fej": [6, 7], "cim": "Munka, energia, teljesítmény"}, {"az": "08-09", "fej": [8, 9], "cim": "Lendület, ütközések"}, {"az": "10", "fej": [10], "cim": "Merev testek egyensúlya"}, {"az": "11-12", "fej": [11, 12], "cim": "Forgómozgás"}, {"az": "13", "fej": [13], "cim": "Perdület, gördülés"}, {"az": "15", "fej": [15], "cim": "Rezgések"}, {"az": "16", "fej": [16], "cim": "Gravitáció"}, {"az": "17", "fej": [17], "cim": "Folyadékok és gázok mechanikája"}, {"az": "18", "fej": [18], "cim": "Hullámmozgás és hang"}, {"az": "19", "fej": [19], "cim": "A hőtan alapjai"}, {"az": "20", "fej": [20], "cim": "Az ideális gáz"}, {"az": "21", "fej": [21], "cim": "A termodinamika első főtétele"}, {"az": "21-23", "fej": [21, 22, 23], "cim": "Körfolyamatok, második főtétel"}, {"az": "24", "fej": [24], "cim": "Elektrosztatikai alapok"}, {"az": "25-26", "fej": [25, 26], "cim": "Elektromos mező és potenciál"}, {"az": "27", "fej": [27], "cim": "Kondenzátor"}, {"az": "28", "fej": [28], "cim": "Elektromos áram és ellenállás"}, {"az": "29", "fej": [29], "cim": "Egyenáramú hálózatok"}, {"az": "30", "fej": [30], "cim": "A mágneses mező"}, {"az": "31", "fej": [31], "cim": "Az áram mágneses mezeje"}, {"az": "32-33", "fej": [32, 33], "cim": "Elektromágneses indukció"}, {"az": "34", "fej": [34], "cim": "Váltakozó áram"}, {"az": "35", "fej": [35], "cim": "Rezgőkör, elektromágneses hullámok"}, {"az": "36", "fej": [36], "cim": "Visszaverődés és törés"}, {"az": "37", "fej": [37], "cim": "Leképezés, optikai eszközök"}, {"az": "38-40", "fej": [38, 39, 40], "cim": "Hullámoptika"}, {"az": "41", "fej": [41], "cim": "Speciális relativitáselmélet"}, {"az": "42", "fej": [42], "cim": "A kvantumfizika kezdetei"}, {"az": "43-45", "fej": [43, 44, 45], "cim": "Atomfizika"}];
 const KATALOGUS = [
 {
 "ut": "1/mechanika/2/peldafeladat/7",
@@ -11,7 +12,8 @@ const KATALOGUS = [
 "leiras": "A labda mellett egyszerre rajzolódik az y–t és a v–t grafikon; állítható a kezdősebesség.",
 "hol": "Példa 2.7",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "02/#lap=19,670"
 },
 {
 "ut": "1/mechanika/2/peldafeladat/8",
@@ -25,7 +27,8 @@ const KATALOGUS = [
 "leiras": "Reakcióidő, sebesség és lassulás állítható; a megállási út két részre bontva látszik.",
 "hol": "Példa 2.8",
 "fontos": 2,
-"kesz": true
+"kesz": true,
+"jegyzet": "02/#lap=22,102"
 },
 {
 "ut": "1/mechanika/2/peldafeladat/9",
@@ -39,7 +42,8 @@ const KATALOGUS = [
 "leiras": "Két jármű és a két x–t grafikon; a találkozás a grafikonok metszéspontja.",
 "hol": "Példa 2.9",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "02/#lap=23,87"
 },
 {
 "ut": "1/mechanika/2/elmelet/1",
@@ -53,7 +57,8 @@ const KATALOGUS = [
 "leiras": "A szelő két pontja közelíthető egymáshoz, amíg érintő lesz belőle.",
 "hol": "2.5. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "02/#lap=6,538"
 },
 {
 "ut": "1/mechanika/2/elmelet/2",
@@ -67,7 +72,8 @@ const KATALOGUS = [
 "leiras": "A diák rajzolja a v–t grafikont, a program lejátssza hozzá a mozgást; a terület az elmozdulás.",
 "hol": "2.9. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "02/#lap=16,406"
 },
 {
 "ut": "1/mechanika/2/kiserlet/1",
@@ -81,7 +87,8 @@ const KATALOGUS = [
 "leiras": "Galilei mérése: időmérés különböző utakon, az s–t² grafikon egyenes.",
 "hol": "2.7. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "02/#lap=12,559"
 },
 {
 "ut": "1/mechanika/3/peldafeladat/7",
@@ -95,7 +102,8 @@ const KATALOGUS = [
 "leiras": "Ferde hajítás emelt célponttal; látszik, miért ad a másodfokú egyenlet két időpontot.",
 "hol": "Példa 3.7",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "03-04/#lap=14,598"
 },
 {
 "ut": "1/mechanika/3/peldafeladat/8",
@@ -109,7 +117,8 @@ const KATALOGUS = [
 "leiras": "A szög és a lőtávolság kapcsolata, a pótszögek azonos távolsága és a 45°-os maximum.",
 "hol": "Példa 3.8",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "03-04/#lap=15,477"
 },
 {
 "ut": "1/mechanika/3/peldafeladat/9",
@@ -123,7 +132,8 @@ const KATALOGUS = [
 "leiras": "Vízszintes hajítás: az esési idő csak a magasságtól függ, a távolság a sebességtől is.",
 "hol": "Példa 3.9",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "03-04/#lap=16,346"
 },
 {
 "ut": "1/mechanika/3/elmelet/1",
@@ -137,7 +147,8 @@ const KATALOGUS = [
 "leiras": "Két húzható vektor, eredő háromszög- és összetevős módszerrel, élő táblázattal.",
 "hol": "3.4. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "03-04/#lap=7,137"
 },
 {
 "ut": "1/mechanika/3/elmelet/2",
@@ -151,7 +162,8 @@ const KATALOGUS = [
 "leiras": "A pálya vízszintes és függőleges vetülete külön mozog; mindkettő külön kikapcsolható.",
 "hol": "3.7. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "03-04/#lap=14,402"
 },
 {
 "ut": "1/mechanika/3/kiserlet/1",
@@ -165,7 +177,8 @@ const KATALOGUS = [
 "leiras": "Leejtett és vízszintesen ellökött golyó versenye stroboszkópos képen; házi változata két pénzérmével.",
 "hol": "3.7. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "03-04/#lap=14,507"
 },
 {
 "ut": "1/mechanika/3/kiserlet/2",
@@ -179,7 +192,8 @@ const KATALOGUS = [
 "leiras": "Lőtávolságok mérése szórással, grafikon, és a kezdősebesség meghatározása az egyenes meredekségéből.",
 "hol": "3.7. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "03-04/#lap=16,171"
 },
 {
 "ut": "1/mechanika/4/peldafeladat/2",
@@ -193,7 +207,8 @@ const KATALOGUS = [
 "leiras": "A sugár és a fordulatszám állítható; a sebesség- és gyorsulásvektor a ponttal együtt fordul.",
 "hol": "Példa 4.2",
 "fontos": 2,
-"kesz": true
+"kesz": true,
+"jegyzet": "03-04/#lap=27,315"
 },
 {
 "ut": "1/mechanika/4/peldafeladat/3",
@@ -207,7 +222,8 @@ const KATALOGUS = [
 "leiras": "Gyorsuló körmozgás; az érintő irányú és a centripetális összetevő eredője.",
 "hol": "Példa 4.3",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "03-04/#lap=27,542"
 },
 {
 "ut": "1/mechanika/4/elmelet/1",
@@ -221,7 +237,8 @@ const KATALOGUS = [
 "leiras": "Két közeli sebességvektor különbsége, ahogy az időköz csökken.",
 "hol": "4.2. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "03-04/#lap=25,542"
 },
 {
 "ut": "1/mechanika/5/peldafeladat/3",
@@ -235,7 +252,8 @@ const KATALOGUS = [
 "leiras": "A hajlásszög állítása közben látszik a nehézségi erő felbontása és a gyorsulás.",
 "hol": "Példa 5.3",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "05/#lap=21,669"
 },
 {
 "ut": "1/mechanika/5/peldafeladat/4",
@@ -249,7 +267,8 @@ const KATALOGUS = [
 "leiras": "A lift gyorsulása állítható, a mérleg mutatója és az erőábra követi.",
 "hol": "Példa 5.4",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "05/#lap=22,707"
 },
 {
 "ut": "1/mechanika/5/peldafeladat/8",
@@ -263,7 +282,8 @@ const KATALOGUS = [
 "leiras": "Két tömeg csigán: gyorsulás, kötélerő, és a határesetek (egyenlő tömegek, szabadesés).",
 "hol": "Példa 5.8",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "05/#lap=27,507"
 },
 {
 "ut": "1/mechanika/5/peldafeladat/10",
@@ -277,7 +297,8 @@ const KATALOGUS = [
 "leiras": "Melyik szögben a legkönnyebb húzni? A súrlódási és a nyomóerő együtt változik.",
 "hol": "Példa 5.10",
 "fontos": 2,
-"kesz": true
+"kesz": true,
+"jegyzet": "05/#lap=31,588"
 },
 {
 "ut": "1/mechanika/5/peldafeladat/13",
@@ -291,7 +312,8 @@ const KATALOGUS = [
 "leiras": "Sebesség, sugár és dőlésszög állítása; mikor nem kell súrlódás?",
 "hol": "Példa 5.13",
 "fontos": 2,
-"kesz": true
+"kesz": true,
+"jegyzet": "05/#lap=35,292"
 },
 {
 "ut": "1/mechanika/5/peldafeladat/17",
@@ -305,7 +327,8 @@ const KATALOGUS = [
 "leiras": "Kúpinga oldalnézetben és felülnézetben, erőábrával.",
 "hol": "Körmozgás-jegyzet, Példa 5.1",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "05-14/#lap=6,563"
 },
 {
 "ut": "1/mechanika/5/peldafeladat/21",
@@ -319,7 +342,8 @@ const KATALOGUS = [
 "leiras": "Kocsi a függőleges körpályán: hol válik el, ha túl lassú?",
 "hol": "Körmozgás-jegyzet, Példa 5.5",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "05-14/#lap=11,244"
 },
 {
 "ut": "1/mechanika/5/elmelet/1",
@@ -333,7 +357,8 @@ const KATALOGUS = [
 "leiras": "A húzóerő lassan nő, a súrlódási erő követi, majd megcsúszik a test; F_s–F grafikon.",
 "hol": "5.9. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "05/#lap=28,319"
 },
 {
 "ut": "1/mechanika/5/kiserlet/1",
@@ -347,7 +372,8 @@ const KATALOGUS = [
 "leiras": "Newton II. törvényének mérése: a–F és a–1/m grafikon.",
 "hol": "5.5. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "05/#lap=14,506"
 },
 {
 "ut": "1/mechanika/5/kiserlet/2",
@@ -361,7 +387,8 @@ const KATALOGUS = [
 "leiras": "A lejtő emelése a megcsúszásig, ismételt mérés, átlag és hiba.",
 "hol": "Példa 5.9",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "05/#lap=30,695"
 },
 {
 "ut": "1/mechanika/6/peldafeladat/5",
@@ -375,7 +402,8 @@ const KATALOGUS = [
 "leiras": "Az erő–megnyúlás grafikon alatti terület lépésről lépésre nő, ez a munka.",
 "hol": "Példa 6.5",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "06-07/#lap=12,673"
 },
 {
 "ut": "1/mechanika/6/peldafeladat/8",
@@ -389,7 +417,8 @@ const KATALOGUS = [
 "leiras": "A pálya alakja húzható, az energiaoszlopok követik a kocsit.",
 "hol": "Példa 6.8",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "06-07/#lap=16,697"
 },
 {
 "ut": "1/mechanika/6/peldafeladat/18",
@@ -403,7 +432,8 @@ const KATALOGUS = [
 "leiras": "A csigák száma állítható: kisebb erő, hosszabb út, azonos munka.",
 "hol": "Példa 6.18",
 "fontos": 2,
-"kesz": true
+"kesz": true,
+"jegyzet": "06-07/#lap=33,262"
 },
 {
 "ut": "1/mechanika/6/elmelet/1",
@@ -417,7 +447,8 @@ const KATALOGUS = [
 "leiras": "Tetszőleges F–s grafikon, vékonyodó téglalapokkal közelített terület.",
 "hol": "6.3. szakasz",
 "fontos": 2,
-"kesz": true
+"kesz": true,
+"jegyzet": "06-07/#lap=8,552"
 },
 {
 "ut": "1/mechanika/7/peldafeladat/3",
@@ -431,7 +462,8 @@ const KATALOGUS = [
 "leiras": "Lengő inga, közben a helyzeti és a mozgási energia oszlopa cserélődik.",
 "hol": "Példa 7.3",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "06-07/#lap=51,527"
 },
 {
 "ut": "1/mechanika/7/peldafeladat/6",
@@ -445,7 +477,8 @@ const KATALOGUS = [
 "leiras": "Mennyi energia vész el, és hol áll meg a kocsi?",
 "hol": "Példa 7.6",
 "fontos": 2,
-"kesz": true
+"kesz": true,
+"jegyzet": "06-07/#lap=58,327"
 },
 {
 "ut": "1/mechanika/7/elmelet/1",
@@ -459,7 +492,8 @@ const KATALOGUS = [
 "leiras": "Golyó a potenciálgörbén: fordulópontok, stabil és labilis egyensúly.",
 "hol": "7.6. szakasz",
 "fontos": 2,
-"kesz": true
+"kesz": true,
+"jegyzet": "06-07/#lap=53,657"
 },
 {
 "ut": "1/mechanika/8/peldafeladat/1",
@@ -473,7 +507,8 @@ const KATALOGUS = [
 "leiras": "Tömeg és sebesség állítható; a lendület megmarad, a mozgási energia nem.",
 "hol": "Példa 8.1",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "08-09/#lap=6,647"
 },
 {
 "ut": "1/mechanika/8/peldafeladat/6",
@@ -487,7 +522,8 @@ const KATALOGUS = [
 "leiras": "Az erő–idő grafikon alatti terület az erőlökés.",
 "hol": "Példa 8.6",
 "fontos": 2,
-"kesz": true
+"kesz": true,
+"jegyzet": "08-09/#lap=12,514"
 },
 {
 "ut": "1/mechanika/8/peldafeladat/9",
@@ -501,7 +537,8 @@ const KATALOGUS = [
 "leiras": "Tolóerő, fogyó tömeg és növekvő gyorsulás.",
 "hol": "Példa 8.9",
 "fontos": 2,
-"kesz": true
+"kesz": true,
+"jegyzet": "08-09/#lap=18,191"
 },
 {
 "ut": "1/mechanika/9/peldafeladat/1",
@@ -515,7 +552,8 @@ const KATALOGUS = [
 "leiras": "Két kocsi, állítható tömegarány; egyenlő tömegeknél sebességcsere.",
 "hol": "Példa 9.1",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "08-09/#lap=29,250"
 },
 {
 "ut": "1/mechanika/9/peldafeladat/2",
@@ -529,7 +567,8 @@ const KATALOGUS = [
 "leiras": "A lövedék sebessége az inga emelkedéséből, két külön lépésben.",
 "hol": "Példa 9.2",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "08-09/#lap=30,685"
 },
 {
 "ut": "1/mechanika/9/elmelet/1",
@@ -543,7 +582,8 @@ const KATALOGUS = [
 "leiras": "Szétrobbanó test: a darabok szétszállnak, a tömegközéppont a parabolán marad.",
 "hol": "9.3. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "08-09/#lap=33,496"
 },
 {
 "ut": "1/mechanika/9/kiserlet/1",
@@ -557,7 +597,8 @@ const KATALOGUS = [
 "leiras": "Fénykapus sebességmérés ütközés előtt és után, a rugalmasság beállításával.",
 "hol": "9.2. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "08-09/#lap=28,386"
 },
 {
 "ut": "1/mechanika/10/peldafeladat/8",
@@ -571,7 +612,8 @@ const KATALOGUS = [
 "leiras": "Tömegek és karok állítása az egyensúlyig.",
 "hol": "Példa 10.8",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "10/#lap=21,709"
 },
 {
 "ut": "1/mechanika/10/peldafeladat/10",
@@ -585,7 +627,8 @@ const KATALOGUS = [
 "leiras": "A létrára mászó ember helye és a szükséges tapadás; mikor csúszik meg?",
 "hol": "Példa 10.10",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "10/#lap=24,444"
 },
 {
 "ut": "1/mechanika/10/elmelet/1",
@@ -599,7 +642,8 @@ const KATALOGUS = [
 "leiras": "Forgatható erő egy rúdon: a nyomaték az erőkarral változik.",
 "hol": "10.2. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "10/#lap=6,584"
 },
 {
 "ut": "1/mechanika/10/kiserlet/1",
@@ -613,7 +657,8 @@ const KATALOGUS = [
 "leiras": "Szabálytalan lemez felfüggesztése több pontban; a függőlegesek a súlypontban metszik egymást.",
 "hol": "10.5. szakasz",
 "fontos": 2,
-"kesz": true
+"kesz": true,
+"jegyzet": "10/#lap=19,639"
 },
 {
 "ut": "1/mechanika/11/elmelet/1",
@@ -627,7 +672,8 @@ const KATALOGUS = [
 "leiras": "A kerék pontjainak sebessége: az érintkezési pont áll, a legfelső kétszer olyan gyors.",
 "hol": "11.4. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "11-12/#lap=14,642"
 },
 {
 "ut": "1/mechanika/12/peldafeladat/4",
@@ -641,7 +687,8 @@ const KATALOGUS = [
 "leiras": "A leeső teher forgatja a hengert; tömeg és sugár állítható.",
 "hol": "Példa 12.4",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "11-12/#lap=34,707"
 },
 {
 "ut": "1/mechanika/12/peldafeladat/9",
@@ -655,7 +702,8 @@ const KATALOGUS = [
 "leiras": "Perdületmegmaradás felülnézetben, a szögsebesség ugrásával.",
 "hol": "Példa 12.9",
 "fontos": 2,
-"kesz": true
+"kesz": true,
+"jegyzet": "11-12/#lap=41,618"
 },
 {
 "ut": "1/mechanika/12/kiserlet/1",
@@ -669,7 +717,8 @@ const KATALOGUS = [
 "leiras": "A karok behúzásakor nő a szögsebesség; Θ, ω és L oszlopa.",
 "hol": "12.8. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "11-12/#lap=38,112"
 },
 {
 "ut": "1/mechanika/13/peldafeladat/2",
@@ -683,7 +732,8 @@ const KATALOGUS = [
 "leiras": "Gömb, henger és karika versenye ugyanazon a lejtőn.",
 "hol": "Példa 13.2",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "13/#lap=9,166"
 },
 {
 "ut": "1/mechanika/13/peldafeladat/5",
@@ -697,7 +747,8 @@ const KATALOGUS = [
 "leiras": "A fonál letekeredése, gyorsulás és kötélerő.",
 "hol": "Példa 13.5",
 "fontos": 3,
-"kesz": true
+"kesz": true,
+"jegyzet": "13/#lap=12,535"
 },
 {
 "ut": "1/mechanika/14/peldafeladat/1",
@@ -711,7 +762,8 @@ const KATALOGUS = [
 "leiras": "Ugyanaz a jelenet kintről és bentről nézve, egymás mellett.",
 "hol": "Példa 14.1",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "05-14/#lap=26,670"
 },
 {
 "ut": "1/mechanika/14/elmelet/1",
@@ -725,7 +777,8 @@ const KATALOGUS = [
 "leiras": "Golyó a forgó korongon, álló és együtt forgó megfigyelővel.",
 "hol": "14.5. szakasz",
 "fontos": 2,
-"kesz": true
+"kesz": true,
+"jegyzet": "05-14/#lap=32,697"
 },
 {
 "ut": "1/mechanika/15/peldafeladat/6",
@@ -739,7 +792,8 @@ const KATALOGUS = [
 "leiras": "A test, a kitérés–idő grafikon és az energiaoszlopok együtt futnak.",
 "hol": "Példa 15.6",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "15/#lap=12,707"
 },
 {
 "ut": "1/mechanika/15/elmelet/1",
@@ -753,7 +807,8 @@ const KATALOGUS = [
 "leiras": "Az egyenletes körmozgás vetülete harmonikus rezgés; a fázis a körön látszik.",
 "hol": "15.3. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "15/#lap=7,602"
 },
 {
 "ut": "1/mechanika/15/elmelet/2",
@@ -767,7 +822,8 @@ const KATALOGUS = [
 "leiras": "A gerjesztő frekvencia és a csillapítás állítható, a rezonanciagörbe pontonként rajzolódik.",
 "hol": "15.8. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "15/#lap=19,550"
 },
 {
 "ut": "1/mechanika/15/kiserlet/1",
@@ -781,7 +837,8 @@ const KATALOGUS = [
 "leiras": "Tíz lengés ideje különböző hosszaknál; T²–ℓ grafikon és g.",
 "hol": "15.5. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "15/#lap=14,536"
 },
 {
 "ut": "1/mechanika/15/kiserlet/2",
@@ -795,7 +852,8 @@ const KATALOGUS = [
 "leiras": "Nyújtással és rezgésidővel, az eredmények összevetése.",
 "hol": "15.4. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "15/#lap=7,695"
 },
 {
 "ut": "1/mechanika/16/peldafeladat/4",
@@ -809,7 +867,8 @@ const KATALOGUS = [
 "leiras": "A magassághoz tartozó sebesség és keringési idő; túl lassan leesik, túl gyorsan ellipszis.",
 "hol": "Példa 16.4",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "16/#lap=10,228"
 },
 {
 "ut": "1/mechanika/16/elmelet/1",
@@ -823,7 +882,8 @@ const KATALOGUS = [
 "leiras": "Bolygó ellipszispályán, egyenlő idők alatt súrolt egyenlő területek.",
 "hol": "16.2. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "16/#lap=4,585"
 },
 {
 "ut": "1/mechanika/16/kiserlet/1",
@@ -837,7 +897,8 @@ const KATALOGUS = [
 "leiras": "A tükör fényfoltjának elmozdulásából a gravitációs állandó.",
 "hol": "16.4. szakasz",
 "fontos": 2,
-"kesz": true
+"kesz": true,
+"jegyzet": "16/#lap=13,328"
 },
 {
 "ut": "1/mechanika/17/peldafeladat/4",
@@ -851,7 +912,8 @@ const KATALOGUS = [
 "leiras": "Lyuk a tartály oldalán: melyik magasságból megy legmesszebb a sugár?",
 "hol": "Példa 17.4",
 "fontos": 2,
-"kesz": true
+"kesz": true,
+"jegyzet": "17/#lap=19,404"
 },
 {
 "ut": "1/mechanika/17/elmelet/1",
@@ -865,7 +927,8 @@ const KATALOGUS = [
 "leiras": "Sebesség és nyomás a cső keresztmetszetének állítása közben.",
 "hol": "17.6. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "17/#lap=17,708"
 },
 {
 "ut": "1/mechanika/17/kiserlet/1",
@@ -879,7 +942,8 @@ const KATALOGUS = [
 "leiras": "Erőmérőn függő test vízbe merítése; a kiszorított víz súlya.",
 "hol": "17.4. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "17/#lap=13,109"
 },
 {
 "ut": "1/mechanika/18/peldafeladat/4",
@@ -893,7 +957,8 @@ const KATALOGUS = [
 "leiras": "Alaphang és felharmonikusok a feszítőerő és a hossz állításával.",
 "hol": "Példa 18.4",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "18/#lap=21,598"
 },
 {
 "ut": "1/mechanika/18/peldafeladat/6",
@@ -907,7 +972,8 @@ const KATALOGUS = [
 "leiras": "A hullámfrontok torlódása és a hallott frekvencia.",
 "hol": "Példa 18.6",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "18/#lap=25,197"
 },
 {
 "ut": "1/mechanika/18/elmelet/1",
@@ -921,7 +987,8 @@ const KATALOGUS = [
 "leiras": "Egy kiszemelt pont csak fel-le mozog, a hullám mégis halad.",
 "hol": "18.4. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "18/#lap=7,695"
 },
 {
 "ut": "1/mechanika/18/elmelet/2",
@@ -935,7 +1002,8 @@ const KATALOGUS = [
 "leiras": "Szuperpozíció, állóhullám és lebegés, állítható frekvenciákkal.",
 "hol": "18.9. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "18/#lap=18,531"
 },
 {
 "ut": "1/mechanika/18/kiserlet/1",
@@ -949,7 +1017,8 @@ const KATALOGUS = [
 "leiras": "A vízszint mozgatása a rezonanciáig; hullámhossz és hangsebesség.",
 "hol": "18.9. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "18/#lap=22,153"
 },
 {
 "ut": "1/hotan/19/peldafeladat/5",
@@ -963,7 +1032,8 @@ const KATALOGUS = [
 "leiras": "A keverés végállapota: csak víz, vagy marad jég? Hőmérleg oszlopokkal.",
 "hol": "Példa 19.5",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "19/#lap=15,254"
 },
 {
 "ut": "1/hotan/19/elmelet/1",
@@ -977,7 +1047,8 @@ const KATALOGUS = [
 "leiras": "Melegítési görbe állandó teljesítménnyel, a szakaszok magyarázatával.",
 "hol": "19.5. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "19/#lap=13,647"
 },
 {
 "ut": "1/hotan/19/kiserlet/1",
@@ -991,7 +1062,8 @@ const KATALOGUS = [
 "leiras": "Forró fém a vízben, a közös hőmérséklet leolvasása, a veszteség hatása.",
 "hol": "Példa 19.3",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "19/#lap=13,382"
 },
 {
 "ut": "1/hotan/20/peldafeladat/3",
@@ -1005,7 +1077,8 @@ const KATALOGUS = [
 "leiras": "Ugyanaz a pont mozog a p–V, p–T és V–T síkon.",
 "hol": "Példa 20.3",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "20/#lap=11,230"
 },
 {
 "ut": "1/hotan/20/elmelet/1",
@@ -1019,7 +1092,8 @@ const KATALOGUS = [
 "leiras": "Részecskék dugattyús hengerben: a nyomás a falnak ütközésekből áll össze.",
 "hol": "20.3. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "20/#lap=13,253"
 },
 {
 "ut": "1/hotan/20/kiserlet/1",
@@ -1033,7 +1107,8 @@ const KATALOGUS = [
 "leiras": "A cső döntésével változik a nyomás; p és V szorzata állandó.",
 "hol": "20.2. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "20/#lap=4,697"
 },
 {
 "ut": "1/hotan/21/peldafeladat/1",
@@ -1047,7 +1122,8 @@ const KATALOGUS = [
 "leiras": "A bevitt hő megoszlása munkára és belső energiára.",
 "hol": "Példa 21.1",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "21/#lap=10,550"
 },
 {
 "ut": "1/hotan/21/elmelet/1",
@@ -1061,7 +1137,8 @@ const KATALOGUS = [
 "leiras": "Izochor, izobár, izoterm és adiabatikus út ugyanabból az állapotból.",
 "hol": "21.5. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "21/#lap=8,555"
 },
 {
 "ut": "1/hotan/22/peldafeladat/1",
@@ -1075,7 +1152,8 @@ const KATALOGUS = [
 "leiras": "A munka a körbezárt terület; a sarkok húzhatók.",
 "hol": "Példa 22.1",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "21-23/#lap=5,443"
 },
 {
 "ut": "1/hotan/22/elmelet/1",
@@ -1089,7 +1167,8 @@ const KATALOGUS = [
 "leiras": "Gázrészecskék szétterjedése két térfélen; a visszatérés valószínűsége.",
 "hol": "22.9. szakasz",
 "fontos": 2,
-"kesz": true
+"kesz": true,
+"jegyzet": "21-23/#lap=14,327"
 },
 {
 "ut": "1/hotan/22/elmelet/2",
@@ -1103,7 +1182,8 @@ const KATALOGUS = [
 "leiras": "Mozgó dugattyú és vele együtt a p–V diagram.",
 "hol": "22.6. szakasz",
 "fontos": 2,
-"kesz": true
+"kesz": true,
+"jegyzet": "21-23/#lap=10,697"
 },
 {
 "ut": "2/elektromossagtan/24/peldafeladat/1",
@@ -1117,7 +1197,8 @@ const KATALOGUS = [
 "leiras": "Két fonálon függő töltött gömb; a szögből a töltés.",
 "hol": "Példa 24.1",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "24/#lap=10,706"
 },
 {
 "ut": "2/elektromossagtan/24/peldafeladat/2",
@@ -1131,7 +1212,8 @@ const KATALOGUS = [
 "leiras": "A töltések húzhatók, az eredő erő vektorosan összeáll.",
 "hol": "Példa 24.2",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "24/#lap=11,571"
 },
 {
 "ut": "2/elektromossagtan/24/elmelet/1",
@@ -1145,7 +1227,8 @@ const KATALOGUS = [
 "leiras": "Szabadon elhelyezhető töltések, erővonalak és próbatöltés.",
 "hol": "24.5. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "24/#lap=14,280"
 },
 {
 "ut": "2/elektromossagtan/24/kiserlet/1",
@@ -1159,7 +1242,8 @@ const KATALOGUS = [
 "leiras": "Megdörzsölt rúd közelítése, érintés, földelés; hova mennek a töltések?",
 "hol": "24.3. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "24/#lap=7,184"
 },
 {
 "ut": "2/elektromossagtan/25/elmelet/1",
@@ -1173,7 +1257,8 @@ const KATALOGUS = [
 "leiras": "A felület mozgatható a töltések között; csak a bent lévő töltés számít.",
 "hol": "25.3. szakasz",
 "fontos": 2,
-"kesz": true
+"kesz": true,
+"jegyzet": "25-26/#lap=7,112"
 },
 {
 "ut": "2/elektromossagtan/25/kiserlet/1",
@@ -1187,7 +1272,8 @@ const KATALOGUS = [
 "leiras": "Különböző alakú elektródák között rendeződő szemcsék.",
 "hol": "25.1. szakasz",
 "fontos": 2,
-"kesz": true
+"kesz": true,
+"jegyzet": "25-26/#lap=4,109"
 },
 {
 "ut": "2/elektromossagtan/26/peldafeladat/1",
@@ -1201,7 +1287,8 @@ const KATALOGUS = [
 "leiras": "A feszültség és a lemeztávolság hatása a végsebességre.",
 "hol": "Példa 26.1",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "25-26/#lap=24,196"
 },
 {
 "ut": "2/elektromossagtan/26/elmelet/1",
@@ -1215,7 +1302,8 @@ const KATALOGUS = [
 "leiras": "Ekvipotenciális vonalak, térerősség és a töltések „hegye-völgye”.",
 "hol": "26.4. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "25-26/#lap=28,689"
 },
 {
 "ut": "2/elektromossagtan/27/peldafeladat/7",
@@ -1229,7 +1317,8 @@ const KATALOGUS = [
 "leiras": "Rákapcsolt és lekapcsolt telepnél más marad állandó; energia oszlopokkal.",
 "hol": "Példa 27.7",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "27/#lap=17,102"
 },
 {
 "ut": "2/elektromossagtan/27/kiserlet/1",
@@ -1243,7 +1332,8 @@ const KATALOGUS = [
 "leiras": "Áram és feszültség az idő függvényében, az időállandó leolvasása.",
 "hol": "27.5. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "27/#lap=17,571"
 },
 {
 "ut": "2/elektromossagtan/28/elmelet/1",
@@ -1257,7 +1347,8 @@ const KATALOGUS = [
 "leiras": "Rendezetlen mozgás és lassú sodródás; hőmérséklet és ellenállás.",
 "hol": "28.4. szakasz",
 "fontos": 2,
-"kesz": true
+"kesz": true,
+"jegyzet": "28/#lap=10,318"
 },
 {
 "ut": "2/elektromossagtan/28/kiserlet/1",
@@ -1271,7 +1362,8 @@ const KATALOGUS = [
 "leiras": "Ellenállás, izzó és dióda mérése, a műszerek helyes bekötésével.",
 "hol": "28.5. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "28/#lap=11,695"
 },
 {
 "ut": "2/elektromossagtan/29/peldafeladat/2",
@@ -1285,7 +1377,8 @@ const KATALOGUS = [
 "leiras": "Sorba és párhuzamosan kötött izzók fényereje; mi történik, ha az egyik kiég?",
 "hol": "Példa 29.2",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "29/#lap=6,459"
 },
 {
 "ut": "2/elektromossagtan/29/peldafeladat/4",
@@ -1299,7 +1392,8 @@ const KATALOGUS = [
 "leiras": "A telepek feszültsége állítható, az ágak árama előjelesen követi.",
 "hol": "Példa 29.4",
 "fontos": 2,
-"kesz": true
+"kesz": true,
+"jegyzet": "29/#lap=10,461"
 },
 {
 "ut": "2/elektromossagtan/29/elmelet/1",
@@ -1313,7 +1407,8 @@ const KATALOGUS = [
 "leiras": "Telep, ellenállás, izzó, kapcsoló és műszerek szabad összekötése.",
 "hol": "29.2. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "29/#lap=4,373"
 },
 {
 "ut": "2/elektromossagtan/29/kiserlet/1",
@@ -1327,7 +1422,8 @@ const KATALOGUS = [
 "leiras": "A terhelés változtatása, U_k–I grafikon, üresjárási feszültség és rövidzárási áram.",
 "hol": "29.5. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "29/#lap=15,261"
 },
 {
 "ut": "2/elektromossagtan/30/peldafeladat/1",
@@ -1341,7 +1437,8 @@ const KATALOGUS = [
 "leiras": "Sebesség és indukció állítása; a sugár és a keringési idő változása.",
 "hol": "Példa 30.1",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "30/#lap=9,707"
 },
 {
 "ut": "2/elektromossagtan/30/peldafeladat/3",
@@ -1355,7 +1452,8 @@ const KATALOGUS = [
 "leiras": "Különböző tömegű ionok szétválása félkörön.",
 "hol": "Példa 30.3",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "30/#lap=10,414"
 },
 {
 "ut": "2/elektromossagtan/30/peldafeladat/4",
@@ -1369,7 +1467,8 @@ const KATALOGUS = [
 "leiras": "Elektromos és mágneses erő egyensúlya; ki jut át a résen?",
 "hol": "Példa 30.4",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "30/#lap=14,209"
 },
 {
 "ut": "2/elektromossagtan/30/elmelet/1",
@@ -1383,7 +1482,8 @@ const KATALOGUS = [
 "leiras": "Gyorsítás a résben, növekvő félkörök, állandó keringési idő.",
 "hol": "30.3. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "30/#lap=12,652"
 },
 {
 "ut": "2/elektromossagtan/31/elmelet/1",
@@ -1397,7 +1497,8 @@ const KATALOGUS = [
 "leiras": "Az áramirányok és a távolság állítása: vonzás vagy taszítás.",
 "hol": "31.2. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "31/#lap=8,346"
 },
 {
 "ut": "2/elektromossagtan/31/kiserlet/1",
@@ -1411,7 +1512,8 @@ const KATALOGUS = [
 "leiras": "Iránytű a vezető alatt és fölött, állítható árammal.",
 "hol": "31.1. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "31/#lap=3,409"
 },
 {
 "ut": "2/elektromossagtan/31/kiserlet/2",
@@ -1425,7 +1527,8 @@ const KATALOGUS = [
 "leiras": "Egyenes vezető, hurok és tekercs mezejének kirajzolása.",
 "hol": "31.3. szakasz",
 "fontos": 2,
-"kesz": true
+"kesz": true,
+"jegyzet": "31/#lap=13,337"
 },
 {
 "ut": "2/elektromossagtan/32/peldafeladat/3",
@@ -1439,7 +1542,8 @@ const KATALOGUS = [
 "leiras": "A mozgatott rúd feszültsége, árama és a fékező erő.",
 "hol": "Példa 32.3",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "32-33/#lap=7,684"
 },
 {
 "ut": "2/elektromossagtan/32/elmelet/1",
@@ -1453,7 +1557,8 @@ const KATALOGUS = [
 "leiras": "A mágnes közelítése és távolítása; az indukált áram iránya lépésenként.",
 "hol": "32.4. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "32-33/#lap=9,707"
 },
 {
 "ut": "2/elektromossagtan/32/elmelet/2",
@@ -1467,7 +1572,8 @@ const KATALOGUS = [
 "leiras": "Lassan növő áram, kikapcsoláskor feszültséglökés.",
 "hol": "32.8. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "32-33/#lap=14,566"
 },
 {
 "ut": "2/elektromossagtan/32/kiserlet/1",
@@ -1481,7 +1587,8 @@ const KATALOGUS = [
 "leiras": "Faraday kísérlete kézzel mozgatható mágnessel és műszerrel.",
 "hol": "32.2. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "32-33/#lap=4,282"
 },
 {
 "ut": "2/elektromossagtan/32/kiserlet/2",
@@ -1495,7 +1602,8 @@ const KATALOGUS = [
 "leiras": "Az örvényáramok fékező hatása különböző anyagú csövekben.",
 "hol": "32.5. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "32-33/#lap=11,518"
 },
 {
 "ut": "2/elektromossagtan/34/elmelet/1",
@@ -1509,7 +1617,8 @@ const KATALOGUS = [
 "leiras": "A generátor kerete és a feszültség–idő grafikon együtt fut.",
 "hol": "34.2. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "34/#lap=3,629"
 },
 {
 "ut": "2/elektromossagtan/34/elmelet/2",
@@ -1523,7 +1632,8 @@ const KATALOGUS = [
 "leiras": "Áram és feszültség forgóvektora ellenálláson, tekercsen, kondenzátoron.",
 "hol": "34.6. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "34/#lap=11,652"
 },
 {
 "ut": "2/elektromossagtan/34/kiserlet/1",
@@ -1537,7 +1647,8 @@ const KATALOGUS = [
 "leiras": "Menetszámok és terhelés; feszültségek és áramok mérése.",
 "hol": "34.7. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "34/#lap=16,114"
 },
 {
 "ut": "2/elektromossagtan/35/peldafeladat/2",
@@ -1551,7 +1662,8 @@ const KATALOGUS = [
 "leiras": "A forgókondenzátor állítása közben a rezonanciagörbe végigfut az adókon.",
 "hol": "Példa 35.2",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "35/#lap=9,87"
 },
 {
 "ut": "2/elektromossagtan/35/peldafeladat/4",
@@ -1565,7 +1677,8 @@ const KATALOGUS = [
 "leiras": "A hullámhossz, a frekvencia és az amplitúdó leolvasása mozgó hullámról.",
 "hol": "Példa 35.4",
 "fontos": 2,
-"kesz": true
+"kesz": true,
+"jegyzet": "35/#lap=14,132"
 },
 {
 "ut": "2/elektromossagtan/35/elmelet/1",
@@ -1579,7 +1692,8 @@ const KATALOGUS = [
 "leiras": "A kondenzátor és a tekercs energiája cserélődik, mechanikai rezgéssel párhuzamba állítva.",
 "hol": "35.2. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "35/#lap=4,411"
 },
 {
 "ut": "2/elektromossagtan/35/elmelet/2",
@@ -1593,7 +1707,8 @@ const KATALOGUS = [
 "leiras": "Egymásra merőleges E és B a terjedés irányában.",
 "hol": "35.5. szakasz",
 "fontos": 2,
-"kesz": true
+"kesz": true,
+"jegyzet": "35/#lap=11,246"
 },
 {
 "ut": "2/elektromossagtan/35/kiserlet/1",
@@ -1607,7 +1722,8 @@ const KATALOGUS = [
 "leiras": "Adó és vevő; hangolás, árnyékolás, irány.",
 "hol": "35.6. szakasz",
 "fontos": 2,
-"kesz": true
+"kesz": true,
+"jegyzet": "35/#lap=14,597"
 },
 {
 "ut": "2/optika/36/peldafeladat/1",
@@ -1621,7 +1737,8 @@ const KATALOGUS = [
 "leiras": "A tükör elforgatása kétszer akkora szöggel fordítja el a visszavert sugarat.",
 "hol": "Példa 36.1",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "36/#lap=8,695"
 },
 {
 "ut": "2/optika/36/peldafeladat/4",
@@ -1635,7 +1752,8 @@ const KATALOGUS = [
 "leiras": "A víz alatti tárgy látszólagos helye a nézőpont mozgatásakor.",
 "hol": "Példa 36.4",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "36/#lap=16,491"
 },
 {
 "ut": "2/optika/36/peldafeladat/6",
@@ -1649,7 +1767,8 @@ const KATALOGUS = [
 "leiras": "A belépési szög állításakor a fény bent marad vagy kilép a szál falán.",
 "hol": "Példa 36.6",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "36/#lap=19,365"
 },
 {
 "ut": "2/optika/36/peldafeladat/8",
@@ -1663,7 +1782,8 @@ const KATALOGUS = [
 "leiras": "A sugár útja a prizmán át, a törőszög és a törésmutató állításával.",
 "hol": "Példa 36.8",
 "fontos": 2,
-"kesz": true
+"kesz": true,
+"jegyzet": "36/#lap=20,707"
 },
 {
 "ut": "2/optika/36/elmelet/1",
@@ -1677,7 +1797,8 @@ const KATALOGUS = [
 "leiras": "Forgatható fénysugár két közeg határán, határszöggel.",
 "hol": "36.7. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "36/#lap=17,219"
 },
 {
 "ut": "2/optika/36/elmelet/2",
@@ -1691,7 +1812,8 @@ const KATALOGUS = [
 "leiras": "Fehér fény felbontása, szivárvány.",
 "hol": "36.9. szakasz",
 "fontos": 2,
-"kesz": true
+"kesz": true,
+"jegyzet": "36/#lap=21,577"
 },
 {
 "ut": "2/optika/36/kiserlet/1",
@@ -1705,7 +1827,8 @@ const KATALOGUS = [
 "leiras": "Szögpárok leolvasása félkorongon, sin α–sin β grafikon.",
 "hol": "36.6. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "36/#lap=13,393"
 },
 {
 "ut": "2/optika/37/peldafeladat/2",
@@ -1719,7 +1842,8 @@ const KATALOGUS = [
 "leiras": "Mikor nagyít a homorú tükör, és mikor fordul meg a kép?",
 "hol": "Példa 37.2",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "37/#lap=11,296"
 },
 {
 "ut": "2/optika/37/peldafeladat/12",
@@ -1733,7 +1857,8 @@ const KATALOGUS = [
 "leiras": "Az első lencse képe a második tárgya; a lencsék távolsága állítható.",
 "hol": "Példa 37.12",
 "fontos": 2,
-"kesz": true
+"kesz": true,
+"jegyzet": "37/#lap=20,709"
 },
 {
 "ut": "2/optika/37/peldafeladat/16",
@@ -1747,7 +1872,8 @@ const KATALOGUS = [
 "leiras": "Tárgylencse és szemlencse, a szögnagyítás leolvasása.",
 "hol": "Példa 37.16",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "37/#lap=27,87"
 },
 {
 "ut": "2/optika/37/elmelet/1",
@@ -1761,7 +1887,8 @@ const KATALOGUS = [
 "leiras": "Húzható tárgy, nevezetes sugarak, valódi és látszólagos kép.",
 "hol": "37.7. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "37/#lap=17,112"
 },
 {
 "ut": "2/optika/37/elmelet/2",
@@ -1775,7 +1902,8 @@ const KATALOGUS = [
 "leiras": "Homorú és domború tükör nevezetes sugarakkal.",
 "hol": "37.3. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "37/#lap=7,151"
 },
 {
 "ut": "2/optika/37/elmelet/3",
@@ -1789,7 +1917,8 @@ const KATALOGUS = [
 "leiras": "Rövid- és távollátás korrekciója.",
 "hol": "37.9. szakasz",
 "fontos": 2,
-"kesz": true
+"kesz": true,
+"jegyzet": "37/#lap=21,547"
 },
 {
 "ut": "2/optika/37/kiserlet/1",
@@ -1803,7 +1932,8 @@ const KATALOGUS = [
 "leiras": "Tárgy, lencse és ernyő mozgatása az éles képig.",
 "hol": "37.7. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "37/#lap=17,205"
 },
 {
 "ut": "2/optika/38/peldafeladat/4",
@@ -1817,7 +1947,8 @@ const KATALOGUS = [
 "leiras": "A hártya vastagsága állítható; látszik, melyik szín erősödik fel.",
 "hol": "Példa 38.4",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "38-40/#lap=11,367"
 },
 {
 "ut": "2/optika/38/elmelet/1",
@@ -1831,7 +1962,8 @@ const KATALOGUS = [
 "leiras": "Erősítés és kioltás az útkülönbség szerint.",
 "hol": "38.2. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "38-40/#lap=5,417"
 },
 {
 "ut": "2/optika/38/kiserlet/1",
@@ -1845,7 +1977,8 @@ const KATALOGUS = [
 "leiras": "Réstávolság, hullámhossz és ernyőtávolság állítása.",
 "hol": "38.2. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "38-40/#lap=6,211"
 },
 {
 "ut": "2/optika/39/peldafeladat/5",
@@ -1859,7 +1992,8 @@ const KATALOGUS = [
 "leiras": "A színképek rendjei egymás mellett; hol csúsznak egymásba?",
 "hol": "Példa 39.5",
 "fontos": 2,
-"kesz": true
+"kesz": true,
+"jegyzet": "38-40/#lap=27,588"
 },
 {
 "ut": "2/optika/39/elmelet/1",
@@ -1873,7 +2007,8 @@ const KATALOGUS = [
 "leiras": "A rés szélessége és az elhajlási kép.",
 "hol": "39.2. szakasz",
 "fontos": 2,
-"kesz": true
+"kesz": true,
+"jegyzet": "38-40/#lap=23,224"
 },
 {
 "ut": "2/optika/39/kiserlet/1",
@@ -1887,7 +2022,8 @@ const KATALOGUS = [
 "leiras": "Az elhajlási rendek helyéből a lézer hullámhossza.",
 "hol": "39.4. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "38-40/#lap=26,603"
 },
 {
 "ut": "2/optika/40/peldafeladat/2",
@@ -1901,7 +2037,8 @@ const KATALOGUS = [
 "leiras": "A beesési szög és a visszavert fény polarizációja, polárszűrős napszemüveggel nézve.",
 "hol": "Példa 40.2",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "38-40/#lap=42,707"
 },
 {
 "ut": "2/optika/40/kiserlet/1",
@@ -1915,7 +2052,8 @@ const KATALOGUS = [
 "leiras": "A szűrők elforgatása és az átjutó fény erőssége.",
 "hol": "40.2. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "38-40/#lap=40,391"
 },
 {
 "ut": "2/modern-fizika/41/peldafeladat/6",
@@ -1929,7 +2067,8 @@ const KATALOGUS = [
 "leiras": "Egyre több energia, mégsem éri el a fénysebességet; klasszikus és relativisztikus görbe együtt.",
 "hol": "Példa 41.6",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "41/#lap=15,641"
 },
 {
 "ut": "2/modern-fizika/41/peldafeladat/14",
@@ -1943,7 +2082,8 @@ const KATALOGUS = [
 "leiras": "Két ikertestvér órája az út során, állítható sebességgel.",
 "hol": "Példa 41.14",
 "fontos": 2,
-"kesz": true
+"kesz": true,
+"jegyzet": "41/#lap=21,697"
 },
 {
 "ut": "2/modern-fizika/41/elmelet/1",
@@ -1957,7 +2097,8 @@ const KATALOGUS = [
 "leiras": "A mozgó óra lassabban jár: a hosszabb fényút látványosan.",
 "hol": "41.6. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "41/#lap=10,113"
 },
 {
 "ut": "2/modern-fizika/41/elmelet/2",
@@ -1971,7 +2112,8 @@ const KATALOGUS = [
 "leiras": "Villámcsapások a vonatnál, két megfigyelővel.",
 "hol": "41.4. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "41/#lap=8,332"
 },
 {
 "ut": "2/modern-fizika/41/kiserlet/1",
@@ -1985,7 +2127,8 @@ const KATALOGUS = [
 "leiras": "Hány müon éri el a földet idődilatációval és anélkül?",
 "hol": "41.8. szakasz",
 "fontos": 2,
-"kesz": true
+"kesz": true,
+"jegyzet": "41/#lap=13,328"
 },
 {
 "ut": "2/modern-fizika/42/elmelet/1",
@@ -1999,7 +2142,8 @@ const KATALOGUS = [
 "leiras": "A sugárzási görbe és a látszó szín a hőmérséklettel változik.",
 "hol": "42.2. szakasz",
 "fontos": 2,
-"kesz": true
+"kesz": true,
+"jegyzet": "42/#lap=4,478"
 },
 {
 "ut": "2/modern-fizika/42/kiserlet/1",
@@ -2013,7 +2157,8 @@ const KATALOGUS = [
 "leiras": "Frekvencia, fényerő és fékezőfeszültség; a Planck-állandó mérése.",
 "hol": "42.5. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "42/#lap=10,468"
 },
 {
 "ut": "2/modern-fizika/42/kiserlet/2",
@@ -2027,7 +2172,8 @@ const KATALOGUS = [
 "leiras": "Egyesével érkező fotonokból épül fel a csíkos kép.",
 "hol": "42.7. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "42/#lap=21,478"
 },
 {
 "ut": "2/modern-fizika/43/peldafeladat/5",
@@ -2041,7 +2187,8 @@ const KATALOGUS = [
 "leiras": "Fehér fény áthalad a gázon; mely fotonok hiányoznak utána?",
 "hol": "Példa 43.5",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "43-45/#lap=12,303"
 },
 {
 "ut": "2/modern-fizika/43/elmelet/1",
@@ -2055,7 +2202,8 @@ const KATALOGUS = [
 "leiras": "Ugrások a hidrogénatomban, a kibocsátott foton színével.",
 "hol": "43.6. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "43-45/#lap=11,242"
 },
 {
 "ut": "2/modern-fizika/43/kiserlet/1",
@@ -2069,7 +2217,8 @@ const KATALOGUS = [
 "leiras": "Egyenként becsapódó elektronokból kirajzolódó interferenciakép.",
 "hol": "43.9. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "43-45/#lap=15,364"
 },
 {
 "ut": "2/modern-fizika/43/kiserlet/2",
@@ -2083,7 +2232,8 @@ const KATALOGUS = [
 "leiras": "Alfa-részecskék eltérülése két atommodell szerint.",
 "hol": "43.3. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "43-45/#lap=6,626"
 },
 {
 "ut": "2/modern-fizika/43/kiserlet/3",
@@ -2097,7 +2247,8 @@ const KATALOGUS = [
 "leiras": "Lebegő csepp a lemezek között; a töltések közös egysége.",
 "hol": "43.2. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "43-45/#lap=4,386"
 },
 {
 "ut": "2/modern-fizika/44/elmelet/1",
@@ -2111,7 +2262,8 @@ const KATALOGUS = [
 "leiras": "Elektronok egyenkénti beépítése a Pauli-elv és a Hund-szabály szerint.",
 "hol": "44.4. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "43-45/#lap=30,114"
 },
 {
 "ut": "2/modern-fizika/45/elmelet/1",
@@ -2125,7 +2277,8 @@ const KATALOGUS = [
 "leiras": "Neutronok és uránmagok; moderátor és szabályozórudak hatása.",
 "hol": "45.7. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "43-45/#lap=50,547"
 },
 {
 "ut": "2/modern-fizika/45/elmelet/2",
@@ -2139,7 +2292,8 @@ const KATALOGUS = [
 "leiras": "Miért ad energiát a hasadás és az egyesülés is?",
 "hol": "45.3. szakasz",
 "fontos": 2,
-"kesz": true
+"kesz": true,
+"jegyzet": "43-45/#lap=43,432"
 },
 {
 "ut": "2/modern-fizika/45/kiserlet/1",
@@ -2153,6 +2307,7 @@ const KATALOGUS = [
 "leiras": "Számlálóval mért, véletlenül szóró beütésszámok; a felezési idő leolvasása.",
 "hol": "45.5. szakasz",
 "fontos": 1,
-"kesz": true
+"kesz": true,
+"jegyzet": "43-45/#lap=46,679"
 }
 ];
